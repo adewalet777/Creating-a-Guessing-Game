@@ -41,7 +41,7 @@ function checkGuesses() {
 }
 
 function resetGame() {
-    targetNumber = Math.floor(Math.random() * 10) + 1;
+    targetNumber = Math.floor(Math.random() *  10) + 1;
     guessList.innerHTML = '';
     resultElement.textContent = '';
     resultElement.style.color = '#4CAF50';
